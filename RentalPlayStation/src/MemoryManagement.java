@@ -21,7 +21,6 @@ public static void main(String[] args) {
                 unit,
                 2,
                 "14:00",
-                "16:00",
                 19000,
                 19000,
                 "Cash"
